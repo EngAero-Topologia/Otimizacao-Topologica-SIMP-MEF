@@ -88,3 +88,13 @@ Recomenda-se também alterar o nome da pasta de saída (`PASTA_SAIDA`) para evit
 O modelo considera elasticidade linear, estado plano de tensões e carregamento estático.
 
 A análise é restrita à resposta estrutural no plano, não contemplando fenômenos de instabilidade estrutural, como a flambagem.
+
+## Resultados da simulação — Fração volumétrica de 70%
+
+### Topologia otimizada
+
+![Topologia otimizada](resultados_compressao_70pct/topologia.png)
+
+### Histórico de convergência
+
+![Histórico de convergência](resultados_compressao_70pct/convergencia.png)
