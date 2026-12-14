@@ -1,0 +1,8 @@
+Elementos: 1600
+Nos: 1701
+Forca total: -500.00000000 N
+Compliance final: 24.7484908877 N.mm
+Volume final: 0.70000000
+Iteracoes: 24
+Reacao X: 500.00000000 N
+Deslocamento X medio na borda direita: -0.0496459250 mm
